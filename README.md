@@ -1,0 +1,1 @@
+Entrar en la seccion de Releases en la derecha al medio, ahi estara RPG maker, para probarlo, solo descarguen el archivo zip y despues extranganlo en una carpeta, el exe depende de otros archivos y es recomendable que no sea movido de la carpeta de proyectos2. Este RPG fue hecho con RPG Maker MV.
